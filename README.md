@@ -1,54 +1,16 @@
-Hi, I'm Ese Monday
+# Ese Monday
 
-Developer Relations | Solutions Engineer | AI Infrastructure | 
-Confidential Computing | Kubernetes | Go | TypeScript | Python
+**Enterprise AI Solutions Architect** · Designing governed, cost-aware AI systems for regulated industries (fintech & energy).
 
-I build infrastructure, then I build the path that gets other developers 
-to understand and adopt it.
+I help teams move past fragile AI prototypes into production architectures—making the right trade-offs across **model selection & unit economics**, **RAG / context engineering**, **data privacy**, and **ISO 27001 / 42001 compliance**.
 
-5+ years of software engineering across fintech, telecom, and distributed 
-infrastructure. Previously Technology Evangelist at Phala Network, working 
-on hardware-isolated Trusted Execution Environments (TEE) and confidential 
-computing, the same privacy-preserving infrastructure AI teams now need for 
-secure inference and data pipelines. KCNA certified (Kubernetes and Cloud 
-Native Associate). AWS AI & ML Scholar.
+### What I Build & Optimize
+- **Architecture Fit:** Knowing when to use an LLM agent, when to rely on context engineering/RAG, and when deterministic SQL or rules engines are safer and cheaper.
+- **Model Strategy & Cost:** Routing between frontier models, open-weight models, and fine-tuned SLMs (LoRA) to hit latency budgets and lower cost-per-workflow.
+- **Governed Retrieval:** Building open-source RAG pipelines with strict access controls (PostgreSQL, `pgvector`, Row-Level Security), citation grounding, and drift monitoring.
+- **Privacy & Auditability:** Designing zero-trust boundaries (GDPR, PII redaction, TEEs/confidential computing, VPC inference) with full prompt/output lineage and human-in-the-loop approvals.
 
-
-
-## Things I've built
-**Flare Africa** - founded and run a developer community from zero, 
-Flare Foundation grant-funded, milestone-based, still growing.
-
-**IRIS Agent Lifecycle SDK** - onchain agent identity, storage, and 
-reputation scoring, built on an ERC-8004-inspired registry.
-
-**EduChain SDK starter template** - removed a recurring dependency 
-conflict for developers setting up HackQuest's SDK.
-
-**Nosen** (in progress) - compliant onchain payroll system for the 
-African workforce.
-
-## Technical Stack
-**Languages:** Go, TypeScript, Python, Solidity
-**Infrastructure:** Kubernetes, Docker, PostgreSQL
-**AI/ML:** Physics-informed machine learning, agent observability
-**Confidential Computing:** Trusted Execution Environments (TEE)
-
-## Engineering Practices
-Idiomatic Go with explicit unit testing and coverage tracking 
-(`go test -cover`). Production-ready local environments via Docker. 
-Developer advocacy: documentation and onboarding paths that get 
-developers from zero to shipped.
-
-## Technical Writing
-* [**Intro to Web3 for Developers**](https://ese-monday.hashnode.dev/intro-to-web3js-a-deep-dive-for-web-developers) — transitioning from Web2 to decentralized architecture.
-* [**Mastering OOP Principles**](https://ese-monday.hashnode.dev/a-comprehensive-guide-to-understanding-oop-principles-encapsulation-abstraction-polymorphism-and-inheritance) — clean code foundations and architectural design patterns.
-* [**Privacy & Compliance**](https://ese-monday.hashnode.dev/managing-cookies-and-ensuring-user-privacy-compliance) — navigating cookies and user data compliance in modern apps.
-
----
-
-Open to **Developer Relations**, **Solutions Engineering**, and 
-**AI Infrastructure** roles, anywhere in the world.
-
-
-[LinkedIn](https://www.linkedin.com/in/ese-monday) | [Twitter](https://twitter.com/EseMonday1)
+### Highlighted Work
+-  **Research:** Co-author, *Toward a Compositional Knowledge Architecture for a Shared Organizational Cortex* (`arXiv:2611.05753`)
+-  **Core Stack:** Python · SQL · PostgreSQL (`pgvector` + RLS) · Go · TypeScript · Docker · Kubernetes · AWS
+-  **Education:** MSc Computer Science, University of Hertfordshire (Jan 2027) · B.Eng Petroleum Engineering
